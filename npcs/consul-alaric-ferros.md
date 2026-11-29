@@ -4,7 +4,7 @@ type: npcs
 name: Consul Alaric Ferros
 status: alive
 tags: [npc, ambassador, consul, corporate, piltover, ferros, magitech, ring-city, councilor]
-related: [piltover, council-of-piltover, vanderbilt-ferros, high-council-of-the-ring-city, the-grand-aegis-fleet, magitech]
+related: [piltover, council-of-piltover, vanderbilt-ferros, high-council-of-the-ring-city, the-grand-containment-fleet, magitech]
 location: "[[the-ring-city]]"
 factions: "[[council-of-piltover]]"
 wants: "Expand global export markets for Piltover magitech, secure foreign mineral imports, and out-lobby traditional guilds."

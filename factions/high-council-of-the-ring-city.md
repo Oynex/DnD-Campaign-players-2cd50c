@@ -3,49 +3,68 @@ id: high-council-of-the-ring-city
 type: factions
 name: The High Council of the Ring City
 status: active
-tags: [government, council, senate, guilds, ambassadors, ring-city, trade, politics]
-related: [the-ring-city, the-grand-aegis-fleet, the-order-of-the-graveyard-rose, waning-of-the-containment-fleet]
+tags: [government, council, tricameral, senate, assembly, directory, ring-city, trade, politics]
+related: [the-ring-city, the-grand-containment-fleet, the-order-of-the-graveyard-rose, high-artificer-viktor-arkwright, lady-vespera-moonshadow, waning-of-the-containment-fleet]
 nation: "[[the-ring-city]]"
-goal: "Govern global commerce, balance guild rivalries, manage the Grand Aegis Fleet, and maintain the planetary status quo."
+goal: "Govern global commerce, balance continental coalitions, manage the Grand Containment Fleet, and maintain planetary equilibrium."
 ---
 
 ## Overview
-The supreme governing assembly of **[[the-ring-city]]** and the ultimate geopolitical forum on [[rubicon]]. Operating from the majestic marble rotunda of the **Grand Spire of Concord** in the Inner Ring, the High Council dictates global maritime tariffs, standardizes international banking currencies, negotiates continental peace treaties, and oversees the funding of **[[the-grand-aegis-fleet]]**.
+The supreme governing apparatus of **[[the-ring-city]]** and the ultimate geopolitical forum on [[rubicon]]. Operating from the majestic marble rotunda of the **Grand Spire of Concord** in the Inner Ring, the government of the Ring City is structured as a sophisticated **hierarchical tricameral pipeline** designed to balance international diplomacy, domestic guild economics, labor rights, and planetary defense:
 
-The High Council is composed of sixteen permanent voting seats:
-- **The Mysterious First Seat (The Council Leader):** Occupied by an enigmatic, veiled figure whose true identity is the greatest state secret in the world—in truth, **[[the-lady-rose]]** herself, operating the levers of international power from behind the scenes.
-- **The Ten Great Guildmasters:** The legendary supreme leaders of Rubicon's ten sovereign vocational guilds, representing finance, navigation, alchemy, engineering, arcana, espionage, agriculture, law, fine crafts, and mercenary arms.
-- **The Five Sovereign Ambassadors:** Plenipotentiary envoys representing the five major empires contributing to the blockade fleet.
+1. **The Chamber of Commons (The Lower House):** The vast civic assembly of economic, vocational, and labor power where all domestic legislation, labor codes, and trade tariffs originate.
+2. **The Senate of Nations (The Upper House):** The sovereign assembly of nations that sits directly above the Lower House. Because decisions made in the Ring City reverberate globally, **bills passed by the Lower House must be formally submitted to the Senate of Nations for international scrutiny and ratification**.
+3. **The Executive Directory (The Cabinet of Five):** The supreme executive body holding absolute veto power. Only bills that successfully pass both the Commons and the Senate are submitted to the Directory for final enactment or veto.
+
+Neither the Lower House nor the Upper House possesses any veto powers—veto authority is held exclusively by the Executive Directory.
 
 > [!read-aloud]
-> Within the colossal rotunda of the Grand Spire of Concord, shafts of sunlight illuminate sixteen tiered thrones arranged in a grand circle around a sunken mosaic map of the world. High above the polished white marble, flags of every guild and nation flutter softly. Here, an arch-banker in cloth-of-gold whispers with a High Elven ambassador, while a masked alchemical grandmaster glares across the chamber at an armored Noxian envoy. The quiet murmurs of these sixteen figures dictate the price of bread, the movement of fleets, and the fate of empires.
+> Within the colossal tiered rotunda of the Grand Spire of Concord, three concentric levels of carved stone balconies rise beneath a soaring dome of stained glass and brass ribs. On the floor below, hundreds of guildmasters, union leaders, and knight commanders roar in impassioned debate over proposed trade tariffs. Above them in the diplomatic gallery, sovereign ambassadors in velvet, iron, and jade review the passed scrolls, voting whether to endorse or reject them before sending them up to the high dais. And at the apex, shrouded behind a screen of enchanted gossamer silk, sits the Executive Directory, from which final decrees and unyielding vetoes descend like thunderbolts.
 
-## The Sixteen Voting Seats
+---
 
-### The Leadership
-- **The First Seat (Council Leader):** Publicly known only as the *Sovereign Arbiter of Concord*, an enigmatic hooded figure who casts the tie-breaking vote and moderates debates. In truth, the First Seat is held in absolute secrecy by **[[the-lady-rose]]**, founder of **[[the-order-of-the-graveyard-rose]]**.
+## The Legislative Pipeline (How Global Laws Pass)
+Because the Ring City is the financial and logistical heart of Rubicon, every civic or commercial decision carries planetary consequences. The legislative process follows an unyielding vertical ladder:
+1. **Origination in the Commons:** A bill regarding trade tariffs, guild charters, harbor regulations, or labor codes is debated and voted upon by the **Chamber of Commons**.
+2. **Elevation to the Senate:** If the bill passes the Commons, it is formally transmitted upward to the **Senate of Nations**. The ambassadors evaluate the legislation for geopolitical fallout, continental security, and international treaty compliance. If the Senate rejects the bill, it is killed or remanded back down for redrafting.
+3. **Submission to the Directory:** Only legislation that clears **both** the Commons and the Senate ascends to the **Executive Directory**. The five directors deliberate behind closed doors; if the Cabinet exercises its absolute veto, the bill dies permanently with zero appeal. If approved, the two public directors formally affix the Golden Seal of Concord and proclaim the law worldwide.
 
-### The Ten Great Guilds & Guildmasters
-1. **The Iron Bank of the Three Rings:** Led by High Chancellor **[[aurelius-vance|Aurelius Vance]]** (The Sovereign of Coin).
-2. **The Oceanic Navigators & Cartographers League:** Led by Grand Navigator **[[thalor-wave-strider|Thalor Wave-Strider]]** (The Helmsman).
-3. **The Global Alchemical & Apothecary Conclave:** Led by Grand Magistra **[[veridiana-hex|Veridiana Hex]]** (The Chem-Matriarch).
-4. **The International Artificers & Master-Masons Guild:** Led by Master Artificer **[[torvin-stone-cutter|Torvin Stone-Cutter]]** (The Great Builder).
-5. **The Unseen Syndicate (The Guild of Whispers):** Led by Master **[[silas-mercer|Silas Mercer]]** (The Blind Broker).
-6. **The Arcane Consortium of Planar Scholars:** Led by Arch-Astronomer **[[astrid-silver-weave|Astrid Silver-Weave]]** (The Star-Weaver).
-7. **The Free Mercenary Brotherhood & Sellsword Guild:** Led by Warmaster **[[korren-blood-shield|Korren Blood-Shield]]** (The Iron Marshal).
-8. **The Continental Agrarian & Grain Cartel:** Led by Lady **[[maris-grain-bearer|Maris Grain-Bearer]]** (The Ceres of the Isles).
-9. **The High Juridical Synod (The Scales of Law):** Led by Chief Justiciar **[[elias-vane|Elias Vane]]** (The Inflexible Scale).
-10. **The Silken Exchange (Fine Arts & Curiosities):** Led by Madame **[[lysandria-silk-bloom|Lysandria Silk-Bloom]]** (The Pearl of the Seas).
+---
 
-### The Five Sovereign Ambassadors
-1. **High Elf Ambassador [[lord-faelorn-sun-treader|Lord Faelorn Sun-Treader]]** (Representing **[[summerset-isle]]**).
-2. **Cyrodilic Plenipotentiary [[countess-valeria-aurelius|Countess Valeria Aurelius]]** (Representing **[[cyrodil]]**).
-3. **Noxian War-Envoy [[centurion-drakos-iron-fang|Centurion Drakos Iron-Fang]]** (Representing **[[noxus]]**).
-4. **Cathayan Minister [[minister-chen-long|Minister Chen Long]]** (Representing **[[celestial-empire-of-grand-cathay]]**).
-5. **Piltover Trade Consul [[consul-alaric-ferros|Consul Alaric Ferros]]** (Representing **[[piltover]]**).
+## 1. The Chamber of Commons (The Lower House)
+The Lower House represents the economic muscle, crafts, labor, and martial orders of the known world. It drafts domestic legislation, municipal tariffs, labor regulations, and guild charters:
+- **The Ten Great Guildmasters:** Permanent vocational leaders representing finance (**[[the-iron-bank-of-the-three-rings]]**), navigation (**[[the-oceanic-navigators-league]]**), alchemy (**[[the-alchemical-conclave]]**), masonry (**[[the-international-artificers-guild]]**), intelligence (**[[the-unseen-syndicate]]**), planar arcana (**[[the-arcane-consortium]]**), sellswords (**[[the-mercenary-brotherhood]]**), grain (**[[the-agrarian-grain-cartel]]**), international law (**[[the-high-juridical-synod]]**), and luxury (**[[the-silken-exchange]]**).
+- **The Recognized Workers' Unions:** Elected delegates representing shipyard shipwrights, deepwater dockers, coal stokers, canal barge-hands, and foundry smelters, fighting for worker safety and wages.
+- **Knightly Orders & Adventuring Guilds:** Commanders of chartered chivalric brotherhoods, exploration leagues, and beast-hunting organizations, ensuring that freelance martial forces remain legally regulated.
 
-## The Ultimate Political Playground
-Behind the solemn etiquette of the assembly, the High Council is a maelstrom of cutthroat alliances and geopolitical proxy wars:
-- **The Blockade Tithe Feuds:** Ambassador Sun-Treader relentlessly castigates Envoy Iron-Fang and Countess Aurelius for slashing their empires' mandated defense tithes to **[[the-grand-aegis-fleet]]**.
-- **Monopoly Wars:** The Corporate Consul from Piltover is locked in bitter patent litigation with Master Artificer Torvin Stone-Cutter, while the Alchemical Conclave sabotages Piltover's chem-exports.
-- **The Secret Arbiter:** While ambassadors and guildmasters plot assassinations and market crashes, **[[the-lady-rose]]** uses the worldwide charity network of the Graveyard Rose to intercept their secrets, ensuring no faction ever amasses enough power to fracture the planetary peace.
+---
+
+## 2. The Senate of Nations (The Upper House)
+The Upper House represents sovereign territorial realms and sector delegates. It ratifies international treaties, regulates continental trade routes, and allocates national defense levies for **[[the-grand-containment-fleet]]**:
+- **Sovereign Realm Delegates:**
+  - **[[cyrodil]]:** Represented by [[countess-valeria-aurelius]].
+  - **[[skyrim]]:** Represented by regional Jarldom envoys.
+  - **[[summerset-isle]]:** Represented by [[lord-faelorn-sun-treader]].
+  - **[[piltover]]:** Represented by [[consul-alaric-ferros]].
+  - **[[celestial-empire-of-grand-cathay]]:** Represented by [[minister-chen-long]].
+  - **[[gold-shire]] & [[westfall]]:** Independent agricultural delegates.
+  - **[[ever-song-glade]]:** Wood-elven sylvan envoys.
+  - **[[rivendel]]:** Strategic mountain fortress liaison.
+  - **[[gundabad]]:** Dwarven martial forge delegate.
+- **The Noxian Coalition (Occupied Puppet Delegations):**
+  - **[[noxus]]:** Represented by [[centurion-drakos-iron-fang]].
+  - **[[durotar]], [[stormwind]], and [[duskwood]]:** Under international law, these conquered realms officially maintain separate delegations in the Senate. In practice, however, they operate as coerced puppet ambassadors controlled by Noxian political agents. Because Noxus technically forced them into a "mutual defense coalition" rather than formal annexation, foreign powers find it legally nearly impossible to challenge their voting alignment without provoking open war.
+- **Cross-Sector Upper House Delegates:**
+  - **1 Upper Representative for the Vocational Guilds**
+  - **1 Upper Representative for the Workers' Unions**
+  - **1 Upper Representative for the Knightly & Adventuring Orders**
+
+---
+
+## 3. The Executive Directory (The Cabinet of Five)
+The supreme executive council holding **absolute veto power** over all bills passed by the Commons and the Senate. To protect the Cabinet from political bribery, assassination, and nationalist corruption, its membership is shrouded in intense secrecy:
+- **The Two Public Appointees:** The Upper House elects two distinguished figures to sit on the Cabinet, who act as the sole public face of the Directory, delivering its final decisions to the lower houses:
+  1. **[[high-artificer-viktor-arkwright]]:** The brilliant human scientist celebrated as the brightest mind in existence, who revolutionized world technology by inventing the unified theory of [[magitech]].
+  2. **[[lady-vespera-moonshadow]]:** An ancient, retired High Elven adventurer and master ranger who was a young frontline warrior during the cataclysm 1,500 years ago, whose firsthand wisdom is revered by all nations.
+- **The Three Secret Members:** The remaining three seats are rotated and known only to an ultra-select circle of planetary figures, completely hidden from the public and the general Senate.
+- **The Secret Sovereign:** Above the five directors sits an unacknowledged supreme ruler who commands the Cabinet from the shadows. The public and the Senate believe the Directory is the highest authority; in reality, **[[the-lady-rose]]** secretly guides the five directors from behind the veil, using the worldwide intelligence web of **[[the-order-of-the-graveyard-rose]]** to ensure the survival of mortal civilization.

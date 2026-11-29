@@ -4,7 +4,7 @@ type: npcs
 name: Centurion Drakos Iron-Fang
 status: alive
 tags: [npc, ambassador, military, centurion, noxus, ring-city, councilor]
-related: [noxus, noxian-trifarix, darius, swain, high-council-of-the-ring-city, the-grand-aegis-fleet]
+related: [noxus, noxian-trifarix, darius, swain, high-council-of-the-ring-city, the-grand-containment-fleet]
 location: "[[the-ring-city]]"
 factions: "[[noxian-trifarix]]"
 wants: "Procure naval materials for Noxus, scout foreign fleet weaknesses, and defy guild attempts to regulate imperial expansion."

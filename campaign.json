@@ -5,6 +5,26 @@
   "mode": "player",
   "categories": [
     {
+      "id": "player-party",
+      "label": "Player Party",
+      "folder": "player-party",
+      "icon": "Users",
+      "color": "#10B981",
+      "statuses": [
+        "alive",
+        "missing",
+        "incapacitated",
+        "dead"
+      ],
+      "extraFields": [
+        "player",
+        "class",
+        "race",
+        "origin"
+      ],
+      "playerSafe": true
+    },
+    {
       "id": "npcs",
       "label": "NPCs",
       "folder": "npcs",
@@ -91,22 +111,6 @@
         "resolved"
       ],
       "enableClock": true,
-      "playerSafe": true
-    },
-    {
-      "id": "sessions",
-      "label": "Sessions",
-      "folder": "sessions",
-      "icon": "BookOpen",
-      "color": "#F472B6",
-      "statuses": [
-        "planned",
-        "played"
-      ],
-      "extraFields": [
-        "date",
-        "characters_present"
-      ],
       "playerSafe": true
     },
     {

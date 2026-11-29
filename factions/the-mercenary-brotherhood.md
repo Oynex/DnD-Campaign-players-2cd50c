@@ -4,7 +4,7 @@ type: factions
 name: The Free Mercenary Brotherhood & Sellsword Guild
 status: active
 tags: [guild, mercenaries, warriors, sellswords, arms, ring-city]
-related: [the-ring-city, high-council-of-the-ring-city, korren-blood-shield, the-grand-aegis-fleet]
+related: [the-ring-city, high-council-of-the-ring-city, korren-blood-shield, the-grand-containment-fleet]
 nation: "[[the-ring-city]]"
 goal: "Standardize private military contracts, license mercenary companies, and supply marine cohorts to the fleet."
 ---
@@ -17,4 +17,4 @@ The planetary guild regulating all private armies, sellsword companies, bounty h
 
 ## The Business of Blood
 - **The Contract Seal:** When an empire or merchant house hires private sellswords through the Brotherhood, both sides deposit gold and collateral. Breaching a contract results in a global bounty placed on the offender by the guild.
-- **Supplying the Aegis:** Rotates thousands of veteran shock-marines into the rosters of **[[the-grand-aegis-fleet]]** for dangerous tours along the southern blockade.
+- **Supplying the Aegis:** Rotates thousands of veteran shock-marines into the rosters of **[[the-grand-containment-fleet]]** for dangerous tours along the southern blockade.

@@ -4,7 +4,7 @@ type: npcs
 name: Minister Chen Long
 status: alive
 tags: [npc, ambassador, scholar, mandarin, cathay, ring-city, councilor]
-related: [celestial-empire-of-grand-cathay, cathay, celestial-dragon-emperor, high-council-of-the-ring-city, the-grand-aegis-fleet]
+related: [celestial-empire-of-grand-cathay, cathay, celestial-dragon-emperor, high-council-of-the-ring-city, the-grand-containment-fleet]
 location: "[[the-ring-city]]"
 factions: "[[celestial-empire-of-grand-cathay]]"
 wants: "Preserve Grand Cathay's eastern trade monopolies, observe foreign military readiness, and prepare for the imperial succession."
@@ -20,5 +20,5 @@ Chen embodies the ancient wisdom and enigmatic patience of The First Lands. Whil
 > Robed in cascading green jade silk embroidered with gold celestial clouds and pearl buttons, Minister Chen Long holds a folding paper fan painted with mountain rivers. His long white mustache and kind, crinkled eyes convey a grandfatherly warmth that disarms even the fiercest warlords, yet his gaze misses not a single flicker of deceit in the chamber.
 
 ## Subtle Diplomacy
-- **Upholding the Covenant:** Because Cathay shares living memory of the southern cataclysm (having built [[hells-gate]] 1,500 years ago), Chen quietly supports Lord Faelorn in maintaining **[[the-grand-aegis-fleet]]**, faithfully sending alchemical fire and silk sails to the harbor.
+- **Upholding the Covenant:** Because Cathay shares living memory of the southern cataclysm (having built [[hells-gate]] 1,500 years ago), Chen quietly supports Lord Faelorn in maintaining **[[the-grand-containment-fleet]]**, faithfully sending alchemical fire and silk sails to the harbor.
 - **Succession Anxiety:** Privately watches continental events with mounting concern, knowing that if Grand Cathay fractures into civil war over infant heir [[princess-mei-ling]], the entire eastern trade network will collapse.

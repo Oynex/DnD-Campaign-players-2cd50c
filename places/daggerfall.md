@@ -4,7 +4,7 @@ type: places
 name: Daggerfall
 status: intact
 tags: [city, port, magic, academy, high-magic, leyline, cliffs, rebellion]
-related: [academy-of-daggerfall, archmage-genevieve-astellion, crystal-tower, cyrodil, summerset-isle, piltover, lady-vivienne-astellion, general-kael-stormbringer]
+related: [academy-of-daggerfall, archmage-genevieve-astellion, crystal-tower, cyrodil, summerset-isle, piltover, lady-vivienne-astellion, general-kael-stormbringer, the-oceanic-navigators-league]
 nation: "[[cyrodil]]"
 parent_location: "[[cyrodil]]"
 portrait: assets/daggerfall-portrait-d147967f.jpg
@@ -12,17 +12,19 @@ banner: assets/daggerfall-banner-32e5a7a1.jpg
 ---
 
 ## Overview
-A breathtaking cliffside metropolis situated on the rugged western coast of [[cyrodil]], perched high above crashing ocean waves. Daggerfall is the **undisputed pinnacle of human magical advancement** across [[rubicon]]—a soaring wonder of human enchantment where high magic seamlessly permeates every facet of civic architecture and daily life.
+A breathtaking cliffside metropolis situated on the rugged western coast of [[cyrodil]], perched high above crashing ocean waves. Daggerfall is the **undisputed pinnacle of human magical advancement** across [[rubicon]]—a soaring wonder constructed as a colossal cluster of **magical mega-towers** connected by arched skybridges, levitating transit channels, and luminous crystalline leylines.
 
-Governed jointly with the prestigious [[academy-of-daggerfall]] by High Magister **[[archmage-genevieve-astellion]]** (sister to Council leader [[lady-vivienne-astellion]]), the city is renowned for its crystalline spires, enchanted infrastructure, and radical arcane research.
+The highest and grandest of these monoliths is the monumental **Skyport Tower**, an architectural titan piercing the cloudline that serves as the premier continental mooring hub for trans-oceanic skyships and aerial galleons. Governed jointly with the prestigious [[academy-of-daggerfall]] by High Magister **[[archmage-genevieve-astellion]]** (sister to Council leader [[lady-vivienne-astellion]]), the city is also connected overland to the heart of the continent via the high-speed **Cyrodiil-Daggerfall Imperial Railway**.
 
 > [!read-aloud]
-> Soaring white granite towers and floating crystalline spires crest sheer ocean cliffs, connected by glowing ribbons of light. Magic-powered street lanterns ignite in soft violet hues as twilight falls, while horse-less carriages glide noiselessly along paved thoroughfares on shimmering repulsor fields. Levitating glass elevators and mass arcane transit pods climb the vertical cliff faces with effortless grace, passing floating crystal obelisks that chime softly in harmonic resonance with the sea breeze.
+> Soaring white granite monoliths and floating crystalline mega-towers crest sheer two-thousand-foot ocean cliffs, connected by glowing ribbons of suspended light. Magic-powered street lanterns ignite in soft violet hues as twilight falls, while horse-less carriages glide noiselessly along paved thoroughfares on shimmering repulsor fields. Piercing the heavens above all else stands the colossal Skyport Tower, its upper mooring rings swathed in sea-mist, docking skyships whose silk sails glow with runic currents. Below, the thrum of overland locomotives arriving from Cyrodiil reverberates through deep stone vaults, harmonizing with the distant, uneasy roar of the Western Sea.
 
-## Wonders of the Arcane Metropolis
-Every sector of Daggerfall reflects generations of human magical mastery:
-- **Magical Transit & Architecture:** Levitating funicular lifts carry thousands of citizens up thousand-foot cliff faces in seconds. Mass transit platforms glide along suspended glowing light-rails, while autonomous crystal-sweepers keep the marble plazas pristine.
-- **The Trans-Oceanic Conduit:** Directly south across the ocean stands the **[[crystal-tower]]** on [[summerset-isle]]. Daggerfall and the Crystal Tower anchor a primordial, millions-of-years-old **Magical Leyline** that spans the open sea, establishing the harmonic baseline for global planar stability.
+## The Magical Mega-Towers
+Every sector of Daggerfall rises vertically from the jagged coastal crags:
+- **The Skyport Tower:** The tallest spire in the city and the aerial gateway of western Rubicon. Its upper tiers feature massive magnetic mooring clamps, wind-dampening warding rings, and arcane customs concourses that welcome aerial trade from across the world.
+- **The Grand Rail Terminus:** Built into the bedrock base of the central towers, receiving the high-speed magitech trains connecting the Imperial City of [[cyrodil]] directly to the coast.
+- **The Trans-Oceanic Conduit:** Directly south across the ocean stands the **[[crystal-tower]]** on [[summerset-isle]]. Daggerfall and the Crystal Tower anchor a primordial **Magical Leyline** that spans the open sea, establishing the harmonic baseline for global planar stability.
+- **The Tidal Trench Anomalies:** In recent months, unpredicted violent shifts in deepwater oceanic currents, magnetic dead-zones, and subterranean planar vibrations have been detected along Daggerfall's coastline, drawing the covert attention of **[[the-oceanic-navigators-league]]**.
 
 ## Brewing Powderkeg: The Mage Rebellion
 Beneath Daggerfall's glittering exterior lies a boiling cauldron of social and political crisis:

@@ -4,9 +4,9 @@ type: factions
 name: The Oceanic Navigators & Cartographers League
 status: active
 tags: [guild, navigators, cartographers, naval, sea, exploration, ring-city]
-related: [the-ring-city, high-council-of-the-ring-city, thalor-wave-strider, the-grand-aegis-fleet]
+related: [the-ring-city, high-council-of-the-ring-city, thalor-wave-strider, the-grand-containment-fleet]
 nation: "[[the-ring-city]]"
-goal: "Map the uncharted waters of Rubicon, regulate commercial sea lanes, and pilot the Grand Aegis Fleet."
+goal: "Map the uncharted waters of Rubicon, regulate commercial sea lanes, and pilot the Grand Containment Fleet."
 ---
 
 ## Overview
@@ -19,4 +19,4 @@ Without the League's enchanted sea charts and celestial star-dials, navigation t
 
 ## Guild Operations
 - **The Cartographic Monopoly:** Sells licensed sea charts that detail hidden reefs, siren coves, and oceanic safe corridors.
-- **The Aegis Pilots:** Supplies the specialized navigators who steer **[[the-grand-aegis-fleet]]** through the boiling waters of the southern volcanic trenches.
+- **The Aegis Pilots:** Supplies the specialized navigators who steer **[[the-grand-containment-fleet]]** through the boiling waters of the southern volcanic trenches.
