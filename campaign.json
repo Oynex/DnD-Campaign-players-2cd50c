@@ -5,26 +5,6 @@
   "mode": "player",
   "categories": [
     {
-      "id": "player-party",
-      "label": "Player Party",
-      "folder": "player-party",
-      "icon": "Users",
-      "color": "#10B981",
-      "statuses": [
-        "alive",
-        "missing",
-        "incapacitated",
-        "dead"
-      ],
-      "extraFields": [
-        "player",
-        "class",
-        "race",
-        "origin"
-      ],
-      "playerSafe": true
-    },
-    {
       "id": "npcs",
       "label": "NPCs",
       "folder": "npcs",
@@ -96,21 +76,6 @@
       "extraFields": [
         "giver"
       ],
-      "playerSafe": true
-    },
-    {
-      "id": "developments",
-      "label": "Developments",
-      "folder": "developments",
-      "icon": "Clock",
-      "color": "#A78BFA",
-      "statuses": [
-        "brewing",
-        "active",
-        "escalating",
-        "resolved"
-      ],
-      "enableClock": true,
       "playerSafe": true
     },
     {
