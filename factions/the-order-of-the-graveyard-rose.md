@@ -26,4 +26,4 @@ Across every major realm, the Order maintains three primary institutions:
 ## The Thorn Wardens & The Legend of the Ten Roses
 While the Order's healers are gentle and pacifistic, their sanctuaries are rarely disturbed:
 - **The Thorn Wardens:** Silent, disciplined guardians clad in blackened mail adorned with gray rose cloaks who stand guard at clinic gates to turn away bandits, press-gangs, and looters.
-- **The Folklore of the Ten Roses:** Ballads sung in taverns and bedtime stories whisper of "The Ten Roses"—ten peerless, almost mythical wanderer-knights said to serve as the Order's avenging angels, appearing out of nowhere whenever an atrocity threatens the innocent.
+- **The Folklore of the Ten Roses:** Ballads sung in taverns and bedtime stories whisper of "The Ten Roses"—ten peerless, almost mythical wanderer-knights said to serve as the Order's avenging angels. Folklore tells that they roam the continents independently as solitary guardians, though legends occasionally whisper of rare, inseparable pairings who travel as one whenever an existential threat looms.

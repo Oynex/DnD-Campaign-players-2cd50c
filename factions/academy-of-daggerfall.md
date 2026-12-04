@@ -17,8 +17,9 @@ Under the charter of the city, the Academy is not merely a school—it is the **
 > [!read-aloud]
 > Within the soaring amphitheaters of the Great Spire, floating lecture platforms orbit rotating illusionary projections of planetary leylines and planar geometries. Robed apprentices in pristine sapphire velvet hurry across polished quartz walkways, carrying hovering tome-caddies. Yet beneath the glittering academic prestige, tension hangs thick in the air—armed arcane enforcers patrol the courtyards, their wands drawn and eyes vigilant for student agitation.
 
-## The Fractured Campus
-The Academy is violently divided along class and ideological fault lines:
+## The Fractured Campus & Armed Forces
+The Academy is violently divided along class and ideological fault lines, backed by its dedicated military vanguard:
+- **The Daggerfall Spellsword Corps:** The elite standing martial arm of the Academy, commanded directly by the High Magister. Clad in enchanted sapphire-and-silver plate, these battle-mages blend swift rapier fencing with devastating close-quarters evocation magic, tasked with guarding the high spires, containing volatile planar breaches, and suppressing civil rebellion.
 - **The Highblood Magisters:** Senior archmages and aristocratic faculty who monopolize research grants, crystal patents, and council seats. Deeply corrupt and intensely elitist, they actively suppress lower-tier scholars.
 - **The Underground Dissidents:** An increasingly bold clandestine network of junior apprentices, common-born hedge-wizards, and alchemists who meet in secret basement laboratories, demanding the redistribution of arcane knowledge and threatening armed revolt.
 - **The Resonance Crisis:** Faculty arcanists work in panic around the clock to contain the fracturing **Resonance Tower**, concealing the structural instability from both the public and the Council of Cyrodiil.

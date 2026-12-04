@@ -79,6 +79,21 @@
       "playerSafe": true
     },
     {
+      "id": "developments",
+      "label": "Developments",
+      "folder": "developments",
+      "icon": "Clock",
+      "color": "#A78BFA",
+      "statuses": [
+        "brewing",
+        "active",
+        "escalating",
+        "resolved"
+      ],
+      "enableClock": true,
+      "playerSafe": true
+    },
+    {
       "id": "landmarks",
       "label": "Landmarks",
       "folder": "landmarks",
