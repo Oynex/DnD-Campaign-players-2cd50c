@@ -21,9 +21,9 @@ While the Council officially holds constitutional authority over municipal laws,
 The council is comprised strictly of the heads of Piltover's five regulated monopolies:
 1. **Aethelgard Magitech-Refining Ltd.:** Monopolizes the chemical processing, cutting, and stabilization of raw arcane crystals dredged from the Great Crater basin through advanced **[[crystal-refinement]]**. Commanded by Chief Executive **[[vanderbilt-ferros|Vanderbilt Ferros]]**.
 2. **Krom & Sons Locomotive (KSL):** Dominates the manufacture of heavy pressurized rail engines, armored rolling stock, and long-range sky-freighters (**[[krom-and-sons-locomotives]]**) connecting Piltover to [[rivendel]]. Commanded by Baroness **[[mireille-krom|Mireille Krom]]**.
-3. **The Aether-Weave Munitions:** Produces the high-yield **[[aether-weave-firearms]]**, automated cannon batteries, and energy barrier generators that defend the western passes against Noxian expansion. Commanded by Director **[[kaelen-voss|Kaelen Voss]]**.
+3. **The Aether-Weave Munitions:** Produces the high-yield **[[aether-weave-firearms]]**, automated cannon batteries, and energy barrier generators that defend the western passes against Noxian expansion. Commanded by Director **[[tobias-krell|Tobias Krell]]**.
 4. **Bio-Synthetics (Bio-Synthetica):** Synthesizes industrial stimulants, chemical lubricants, and healing elixirs (**[[synthetic-chem-enhancements]]**); notoriously compromised by illicit underworld laboratories. Commanded by **[[dr-corin-reve|Dr. Corin Reve]]**.
-5. **Trans-Continental Crystal Network (TCCN):** Operates the planetary telegraph relays, crystal power-grid cables, and communication towers spanning western Aethelgard. Commanded by Madame **[[helena-vane-dupont|Helena Vane-DuPont]]**.
+5. **Trans-Continental Crystal Network (TCCN):** Operates the planetary telegraph relays, crystal power-grid cables, and communication towers spanning western Aethelgard. Commanded by Madame **[[helena-dupont|Helena DuPont]]**.
 
 ## The Tri-Cornered Web of Leverage
 - **The Aristocratic Veto:** The corporate directors constantly clash with the **[[high-patricians-of-piltover]]**, who use their ancestral control of the Municipal Senate to block corporate rezoning laws and patent seizures.

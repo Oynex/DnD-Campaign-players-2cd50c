@@ -22,7 +22,7 @@ Over centuries, handling the collective defense budget and maritime logistics of
 
 ## The Three Rings & Global Governance
 - **The Outer Ring:** Sprawling merchant docks, naval drydocks for **[[the-grand-containment-fleet]]**, deepwater warehouses, and international bazaars.
-- **The Middle Ring:** The world headquarters for the Ten Great Vocational Guilds (such as **[[the-iron-bank-of-the-three-rings]]**, **[[the-oceanic-navigators-league]]**, **[[the-alchemical-conclave]]**, **[[the-mercenary-brotherhood]]**, and **[[the-silken-exchange]]**), alongside the major public relief hospices of **[[the-order-of-the-graveyard-rose]]**, union halls, and adventuring chapters.
+- **The Middle Ring:** The world headquarters for the Ten Great Vocational Guilds (such as **[[the-iron-bank-of-the-three-rings]]**, **[[the-oceanic-navigators-league]]**, **[[the-alchemical-conclave]]**, **[[the-mercenary-brotherhood]]**, and **[[the-silken-exchange]]**), alongside the major public relief hospices of **[[the-order-of-the-graveyard-rose]]**, union halls, and chartered adventuring orders like **[[the-order-of-the-pale-lantern]]**.
 - **The Inner Ring:** The seat of supreme authority, housing the Grand Spire of Concord where the hierarchical tricameral government of **[[high-council-of-the-ring-city|The High Council of the Ring City]]** convenes. Here, bills originating in the **Chamber of Commons** (Lower House) must ascend to the **Senate of Nations** (Upper House) for geopolitical ratification, before reaching the five-member **Executive Directory** (The Cabinet of Five, fronted by **[[high-artificer-viktor-arkwright]]** and **[[lady-vespera-moonshadow]]**) for final enactment or absolute veto.
 
 ## The Waning Containment Fleet

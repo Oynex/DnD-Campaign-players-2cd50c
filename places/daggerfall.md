@@ -22,7 +22,8 @@ The highest and grandest of these monoliths is the monumental **Skyport Tower**,
 ## The Magical Mega-Towers
 Every sector of Daggerfall rises vertically from the jagged coastal crags:
 - **The Skyport Tower:** The tallest spire in the city and the aerial gateway of western Rubicon. Its upper tiers feature massive magnetic mooring clamps, wind-dampening warding rings, and arcane customs concourses that welcome aerial trade from across the world.
-- **The Grand Rail Terminus:** Built into the bedrock base of the central towers, receiving the high-speed magitech trains connecting the Imperial City of [[cyrodil]] directly to the coast.
+- **The Grand Terminal & Rail Terminus:** Built into the central spire's lower atrium and bedrock vaults, serving as the grand crossroads where sky-lifts from the Skyport meet the *Imperial Meridian* express trains arriving from the Imperial City of [[cyrodil]].
+- **The Drowned Sinks:** The damp, steam-piped lower tiers beneath the waterline where dockworkers, scrap-tinkers, and black-market apothecaries operate below the Academy's gaze.
 - **The Trans-Oceanic Conduit:** Directly south across the ocean stands the **[[crystal-tower]]** on [[summerset-isle]]. Daggerfall and the Crystal Tower anchor a primordial **Magical Leyline** that spans the open sea, establishing the harmonic baseline for global planar stability.
 - **The Tidal Trench Anomalies:** In recent months, unpredicted violent shifts in deepwater oceanic currents, magnetic dead-zones, and subterranean planar vibrations have been detected along Daggerfall's coastline, drawing the covert attention of **[[the-oceanic-navigators-league]]**.
 

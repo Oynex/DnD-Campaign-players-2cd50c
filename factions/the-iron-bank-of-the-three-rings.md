@@ -4,13 +4,13 @@ type: factions
 name: The Iron Bank of the Three Rings
 status: active
 tags: [guild, bank, finance, gold, economy, loans, ring-city]
-related: [the-ring-city, high-council-of-the-ring-city, aurelius-vance, the-grand-containment-fleet]
+related: [the-ring-city, high-council-of-the-ring-city, octavian-hale, the-grand-containment-fleet]
 nation: "[[the-ring-city]]"
 goal: "Standardize global currency exchange, manage international sovereign debt, and maximize financial returns."
 ---
 
 ## Overview
-The supreme financial institution of [[rubicon]], headquartered within the colossal subterranean granite vaults of the Inner Ring of **[[the-ring-city]]**. Commanded by High Chancellor **[[aurelius-vance]]**, the Iron Bank holds the gold reserves, sovereign debt bonds, and currency minting monopolies of every civilized kingdom in the world.
+The supreme financial institution of [[rubicon]], headquartered within the colossal subterranean granite vaults of the Inner Ring of **[[the-ring-city]]**. Commanded by High Chancellor **[[octavian-hale]]**, the Iron Bank holds the gold reserves, sovereign debt bonds, and currency minting monopolies of every civilized kingdom in the world.
 
 Whether a king requires legions to invade a neighboring province or an merchant fleet to explore the outer reaches, the gold almost invariably flows from the Iron Bank. 
 

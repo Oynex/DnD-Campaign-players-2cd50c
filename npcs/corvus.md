@@ -4,7 +4,7 @@ type: npcs
 name: "Corvus"
 status: alive
 tags: [human, cartographer, daggerfall, navigator, guide, contact]
-related: [daggerfall, the-oceanic-navigators-league, cyrodil]
+related: [daggerfall, the-oceanic-navigators-league, cyrodil, desimer-von-helsing]
 location: "[[daggerfall]]"
 factions: ["[[the-oceanic-navigators-league]]"]
 wants: "Chart the shifting subterranean tide caves off the Daggerfall shelf without drawing the suspicion of the Academy."

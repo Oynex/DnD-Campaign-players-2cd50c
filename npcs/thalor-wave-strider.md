@@ -22,3 +22,4 @@ With salt-and-pepper hair whipped by sea spray and eyes that reflect the azure d
 ## Passion & Mission
 - **Eye on the South:** Has personally witnessed the titanic abyssal horrors rising from the southern trench, treating the containment line as an absolute planetary necessity.
 - **Alliance with the Elves:** Maintains close friendship with **[[fleet-admiral-aislyn]]** of Skywatch, coordinating High Elven and human patrol vectors.
+- **Investigating the Shifting Seas:** Alarmed by erratic ocean currents, unseasonal storms, and failing magical navigation, Thalor has quietly retained multiple free-agent investigators across major ports—including **[[desimer-von-helsing]]**, dispatched to **[[daggerfall]]**.

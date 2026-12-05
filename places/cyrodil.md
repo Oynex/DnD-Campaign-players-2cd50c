@@ -25,7 +25,8 @@ Cyrodiil is locked in a bitter historical conflict with the **[[skyrim|Northern 
 
 ## Key Settlements & Landmarks
 - **[[imperial-city]]:** The 2,000-year-old circular island capital on Lake Rumare, seat of the Council Tower.
-- **[[daggerfall]]:** Fortified academy port on the western cliffs, the pinnacle of human magic.
+- **[[daggerfall]]:** Fortified academy port on the western cliffs, the pinnacle of human magic, linked to the capital by the *Imperial Meridian* railway.
+- **[[highgate-crossing]]:** Strategic mountain trade town guarding the eastern switchback chokepoint toward [[ductus-bridge]] and [[khazad-dum]], jointly patrolled under the Khazad-dûm–Cyrodiil Security Pact.
 - **[[holy-city-of-vivec]]:** Grand waterborne temple city and spiritual stronghold in the south.
 - **[[ductus-bridge]]:** Colossal trans-oceanic highway bridge leading east to the dwarven island of [[khazad-dum]] and [[gundabad]].
 - **Corvan Woodlands:** Vast pine forests managed by House Corvan, source of timber, coal, and recent reality tremors.

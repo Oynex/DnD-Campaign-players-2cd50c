@@ -5,27 +5,6 @@
   "mode": "player",
   "categories": [
     {
-      "id": "player-party",
-      "label": "Player Party",
-      "folder": "player-party",
-      "icon": "Users",
-      "color": "#10B981",
-      "statuses": [
-        "alive",
-        "missing",
-        "incapacitated",
-        "dead"
-      ],
-      "extraFields": [
-        "player",
-        "class",
-        "race",
-        "origin"
-      ],
-      "playerSafe": true,
-      "enableClock": false
-    },
-    {
       "id": "npcs",
       "label": "NPCs",
       "folder": "npcs",

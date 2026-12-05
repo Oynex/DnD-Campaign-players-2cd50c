@@ -20,3 +20,4 @@ Without the League's enchanted sea charts and celestial star-dials, navigation t
 ## Guild Operations
 - **The Cartographic Monopoly:** Sells licensed sea charts that detail hidden reefs, siren coves, and oceanic safe corridors.
 - **The Aegis Pilots:** Supplies the specialized navigators who steer **[[the-grand-containment-fleet]]** through the boiling waters of the southern volcanic trenches.
+- **Independent Anomaly Investigators:** In response to collapsing sea lanes and compass dead-zones, the League hires trusted free-agent hunters and scouts (such as **[[desimer-von-helsing]]**, sent to **[[daggerfall]]**) to investigate coastal anomalies across multiple ports simultaneously.

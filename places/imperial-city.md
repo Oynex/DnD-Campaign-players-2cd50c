@@ -25,3 +25,7 @@ Reflecting the governance of the Six Houses, the city is arranged in grand distr
 - **The Sterling Exchange:** Imperial mint, trading bourses, and international banking houses.
 - **The Temple District:** Grand cathedrals and gardens administered by [[archbishop-aldwin-indoril]].
 - **The Magisterial Precinct:** High courts, legal halls, and watch garrisons overseen by [[lord-sylus-bellator]].
+
+## Transit & Public Legend
+- **The Imperial Meridian Station:** Situated beside the Corvan Quarter's foundries, dispatching high-speed steam locomotives westward through the mountain gorges to [[daggerfall]].
+- **The Legend of Ash & Steel:** Six years ago, a young officer named **[[general-kael-stormbringer]]** famously survived single combat against one of the Ten Roses while clearing a syndicate cell in the city's underbelly—a feat celebrated in taverns and war-colleges across the capital.

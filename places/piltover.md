@@ -12,7 +12,7 @@ parent_location: "[[aethelgard]]"
 ## Overview
 A gleaming coastal city-state nestled on the western crags of [[aethelgard]]. Known as the City of Progress, Piltover is a technological superpower operating **decades ahead of the rest of the world**. 
 
-The source of Piltover’s meteoric rise is an unprecedented abundance of radiant arcane crystals that mysteriously surfaced in a massive crimson crater basin directly beside the city. By relentlessly mining and exploiting these crystals, Piltover has built an industrial miracle powered by [[magitech]].
+The source of Piltover’s meteoric rise began with early **[[steam|Steam Power]]** engineering—an industrial revolution that spread widely from Piltover across the globe—and accelerated exponentially with an unprecedented abundance of radiant arcane crystals that mysteriously surfaced in a massive crimson crater basin directly beside the city. By relentlessly mining and exploiting these crystals, Piltover leaped ahead into an industrial miracle powered by [[magitech]].
 
 > [!read-aloud]
 > Gilded towers, soaring bridges, and gleaming copper domes glitter against the coastal sunset. Giant clockwork mechanisms click in rhythmic perfection within ivory facades, while sleek airships glide silently through the clouds. Near the glowing crystalline quarries outside the city, the air crackles with intense, hair-raising static energy.

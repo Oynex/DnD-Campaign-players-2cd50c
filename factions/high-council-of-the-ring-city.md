@@ -35,7 +35,7 @@ Because the Ring City is the financial and logistical heart of Rubicon, every ci
 The Lower House represents the economic muscle, crafts, labor, and martial orders of the known world. It drafts domestic legislation, municipal tariffs, labor regulations, and guild charters:
 - **The Ten Great Guildmasters:** Permanent vocational leaders representing finance (**[[the-iron-bank-of-the-three-rings]]**), navigation (**[[the-oceanic-navigators-league]]**), alchemy (**[[the-alchemical-conclave]]**), masonry (**[[the-international-artificers-guild]]**), intelligence (**[[the-unseen-syndicate]]**), planar arcana (**[[the-arcane-consortium]]**), sellswords (**[[the-mercenary-brotherhood]]**), grain (**[[the-agrarian-grain-cartel]]**), international law (**[[the-high-juridical-synod]]**), and luxury (**[[the-silken-exchange]]**).
 - **The Recognized Workers' Unions:** Elected delegates representing shipyard shipwrights, deepwater dockers, coal stokers, canal barge-hands, and foundry smelters, fighting for worker safety and wages.
-- **Knightly Orders & Adventuring Guilds:** Commanders of chartered chivalric brotherhoods, exploration leagues, and beast-hunting organizations, ensuring that freelance martial forces remain legally regulated.
+- **Knightly Orders & Adventuring Guilds:** Commanders of chartered chivalric brotherhoods, exploration leagues, and beast-hunting organizations (such as **[[the-order-of-the-pale-lantern]]**), ensuring that freelance martial forces remain legally regulated.
 
 ---
 
@@ -53,7 +53,7 @@ The Upper House represents sovereign territorial realms and sector delegates. It
   - **[[gundabad]]:** Dwarven martial forge delegate.
 - **The Noxian Coalition (Occupied Puppet Delegations):**
   - **[[noxus]]:** Represented by [[centurion-drakos-iron-fang]].
-  - **[[durotar]], [[stormwind]], and [[duskwood]]:** Under international law, these conquered realms officially maintain separate delegations in the Senate. In practice, however, they operate as coerced puppet ambassadors controlled by Noxian political agents. Because Noxus technically forced them into a "mutual defense coalition" rather than formal annexation, foreign powers find it legally nearly impossible to challenge their voting alignment without provoking open war.
+  - **[[durotar]], [[stormwind]], and [[duskwood]]:** Under international law, these conquered realms officially maintain separate delegations in the Senate. In practice, however, they operate as coerced puppet ambassadors controlled by Noxian political agents. Because Noxus technically forced them into a "mutual defense coalition" rather than formal annexation, foreign powers find it legally nearly impossible to challenge their voting alignment without provoking open war. *(Following the liberation of Duskwood, its previous senator was **publicly executed** after an Executive Directory investigation uncovered undeniable demonic ties to the Malakor regime, prompting Noxus to escort a replacement delegate to the Ring City.)*
 - **Cross-Sector Upper House Delegates:**
   - **1 Upper Representative for the Vocational Guilds**
   - **1 Upper Representative for the Workers' Unions**
